@@ -23,7 +23,7 @@
       }
       if (error) error.textContent = "";
       var lines = [
-        "Hello MODA Furniture, I would like a quote.",
+        "Hello Noble Haus Furniture, I would like a quote.",
         "Name: " + name,
         "WhatsApp: " + phone
       ];
@@ -82,7 +82,7 @@
     });
 
     var lines = [
-      "Hello MODA Furniture, I would like to book a site visit.",
+      "Hello Noble Haus Furniture, I would like to book a site visit.",
       "Name: " + (name || ""),
       "WhatsApp: " + (phone || ""),
       "Location: " + place,
