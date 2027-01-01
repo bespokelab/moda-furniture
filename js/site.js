@@ -1,13 +1,4 @@
 (function () {
-  var header = document.querySelector(".site-header");
-  if (header && document.body.classList.contains("home")) {
-    var paintHeader = function () {
-      header.classList.toggle("is-solid", window.scrollY > 20);
-    };
-    paintHeader();
-    window.addEventListener("scroll", paintHeader, { passive: true });
-  }
-
   var quick = document.querySelector("#quick-form");
   if (quick) {
     quick.addEventListener("submit", function (event) {
