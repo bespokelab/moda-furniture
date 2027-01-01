@@ -213,19 +213,38 @@ a[href^="tel:"] { white-space: nowrap; }
 .logo {
   display: flex;
   align-items: center;
+  gap: 12px;
   color: inherit;
   text-decoration: none;
   flex-shrink: 0;
 }
 
-.logo-lockup {
+.logo-mark {
   display: block;
-  --logo-h: 56px;
-  height: var(--logo-h);
-  width: calc(var(--logo-h) * 1024 / 576 * 1.5);
-  max-width: min(calc(78vw * 1.5), 340px);
-  object-fit: fill;
-  object-position: left center;
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.logo-type {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+  color: #0c2340;
+}
+
+.logo-type small {
+  font-family: Outfit, "Segoe UI", sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  margin-top: 5px;
 }
 
 .top-meta {
@@ -303,9 +322,11 @@ a[href^="tel:"] { white-space: nowrap; }
 .book-cta:hover { background: var(--gold-2); }
 
 @media (max-width: 480px) {
-  .logo-lockup {
-    --logo-h: 44px;
+  .logo-mark {
+    width: 48px;
+    height: 48px;
   }
+  .logo-type { font-size: 1.2rem; }
 }
 
 .hero {
@@ -803,8 +824,9 @@ textarea { min-height: 120px; resize: vertical; }
 
 .footer-logo img {
   display: block;
-  height: 92px;
-  width: auto;
+  height: 72px;
+  width: 72px;
+  object-fit: contain;
   border-radius: 6px;
 }
 
